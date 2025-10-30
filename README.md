@@ -7,12 +7,12 @@ It includes features like search, filters, import/export, sorting, and a dynamic
 
 Features
 
-- 🧩 Modular component structure (Navbar, SearchBar, FilterBar, Sort, etc.)
-- 🎨 Clean UI using SCSS modules
-- ⚡ Responsive design
-- 🧠 Dynamic user status popup with position handling
-- 📊 Data table with pagination support
-- 🔤 Plus Jakarta Sans font applied globally
+- Modular component structure (Navbar, SearchBar, FilterBar, Sort, etc.)
+- Clean UI using SCSS modules
+- Responsive design
+- Dynamic user status popup with position handling
+- Data table with pagination support
+- Plus Jakarta Sans font applied globally
 
 ---
 
