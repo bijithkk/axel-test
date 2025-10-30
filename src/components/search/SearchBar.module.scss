@@ -1,0 +1,27 @@
+.searchBar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  background-color: white;
+  width: 450px;
+
+  .icon {
+    font-size: 1.2rem;
+    color: gray;
+  }
+
+  .input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 1rem;
+    color: gray;
+
+    &::placeholder {
+      color: #94a3b8;
+    }
+  }
+}

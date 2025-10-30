@@ -1,0 +1,177 @@
+.tableContainer {
+  width: 100%;
+  margin-top: 1rem;
+  overflow-x: auto;
+  padding: 2rem 2rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0; 
+  border-radius: 1rem; 
+  overflow: hidden; 
+  border: 1px solid #E9EAEB;
+
+
+  td {
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+    color: #535862;
+  }
+
+  th {
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  thead {
+    background-color: #E9EAEB;
+    font-weight: 600;
+    color: gray;
+  }
+
+  tbody tr:hover {
+    background-color: #f8fafc;
+  }
+
+  input[type="checkbox"] {
+    margin-right: 0.5rem;
+    cursor: pointer;
+  }
+
+  th:nth-child(1),
+  td:nth-child(1) {
+    border-right: 1px solid #E9EAEB;
+  }
+}
+
+.statusContainer {
+    display: flex;
+    gap: 0.5rem;
+}
+.status {
+  position: relative;
+  padding: 0.25rem 0.6rem 0.25rem 1.4rem; /* left padding for dot space */
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid #D5D7DA;
+  display: inline-flex;
+  align-items: center;
+  color: #414651;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0.6rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+  }
+}
+
+/* ✅ Different color dots based on status */
+.active::before {
+  background-color: #16a34a; /* green */
+}
+
+.inactive::before {
+  background-color: #fb923c; /* orange */
+}
+
+.onleave::before {
+  background-color: #dc2626; /* red */
+}
+
+.busy::before {
+  background-color: #3b82f6; /* blue */
+}
+
+.away::before {
+  background-color: #facc15; /* yellow */
+}
+
+.terminated::before {
+  background-color: #ef4444; /* red */
+}
+
+.donotdisturb::before {
+  background-color: #b91c1c; /* dark red */
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #e5e7eb;
+}
+
+.userDetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.userName {
+  font-weight: 600;
+  color: #181D27;
+  margin: 0;
+}
+
+.userEmail {
+  font-size: 0.85rem;
+  color: #535862;
+  margin: 0;
+}
+
+.teamContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.teamBadge {
+  background-color: #f3f4f6;
+  color: #181D27;
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+/* 🎨 Team-specific colors */
+.design {
+  background-color: #F9F5FF; 
+  color: #6941C6; 
+  border: 1px solid #E9D7FE; 
+}
+
+.product {
+  background-color: #dbeafe; 
+  color: #175CD3; 
+  border: 1px solid #B2DDFF; 
+}
+
+.marketing {
+  background-color: #EEF4FF; 
+  color: #3538CD; 
+  border: 1px solid #C7D7FE; 
+}
+

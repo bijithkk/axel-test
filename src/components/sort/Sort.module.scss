@@ -1,0 +1,30 @@
+.sortContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  .icon {
+    color: #0f172a;
+  }
+
+  .text {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #0f172a;
+  }
+
+  &:hover {
+    background-color: #f1f5f9;
+    border-color: #94a3b8;
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
